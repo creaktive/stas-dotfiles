@@ -120,4 +120,5 @@ alias apu='sudo apt -y update && sudo apt -y upgrade && sudo apt clean'
 alias nobs='rg -n "[\u2010-\u201F\u2026\u00A0]|[\p{C}--[\t\r\n]]"'
 alias oc='nono run --allow-cwd --profile opencode -- opencode'
 alias cl='nono run --allow-cwd --profile claude-local -- claude --dangerously-skip-permissions'
+alias ply='playwright-mcp --port 8931 &'
 # zprof
